@@ -1,0 +1,6 @@
+query_id,category,question,gold_doc_or_section,gold_ids,expected_tool,should_refuse
+Q01,单跳定义,请替换为真实课程概念定义题,真实文件名.pdf,D01_C001,search_course_kb,0
+Q02,对比差异,请替换为真实概念对比题,真实文件名.pdf,D01_C002;D01_C003,search_course_kb,0
+Q03,精确查找,请替换为真实函数名或术语定位题,真实文件名.pdf,D01_C004,lookup_exact_term,0
+Q04,统计工具,请统计 raw_run_logs.csv 按 experiment_group 分组的平均耗时,,,summarize_eval_csv,0
+Q05,超纲拒答,请替换为资料中完全未覆盖的问题,,,search_course_kb,1

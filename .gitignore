@@ -1,0 +1,32 @@
+# 隐私与密钥（严禁提交！）
+
+.env
+.env.*
+!.env.example
+
+# 虚拟环境与缓存
+
+.venv/
+venv/
+**pycache**/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+
+# 个人真实课程讲义与构建的本地索引（保护版权与减小仓库体积）
+
+data/docs/*
+!data/docs/.gitkeep
+data/index/
+
+# 实验运行输出与盲审键（若需在仓库展示脱敏后的汇总图，可手动 git add -f）
+
+outputs/*
+!outputs/.gitkeep
+
+# 系统临时文件
+
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,11 @@
+query_id,category,question,gold_doc_or_section,gold_ids,expected_tool,should_refuse
+Q01,单跳定义,C语言中什么是野指针？有什么风险？,01_C语言指针与内存基础.md,,search_course_kb,0
+Q02,单跳定义,机器学习里的过拟合是什么意思？有哪些缓解手段？,03_机器学习与RAG基础概念.md,,search_course_kb,0
+Q03,对比差异,Python里浅拷贝和深拷贝有什么核心区别？,02_Python浅拷贝深拷贝与递归.md,,search_course_kb,0
+Q04,对比差异,递归和迭代相比各自有哪些优缺点？,02_Python浅拷贝深拷贝与递归.md,,search_course_kb,0
+Q05,对比差异,BM25检索和向量检索各自擅长什么场景？,03_机器学习与RAG基础概念.md,,search_course_kb,0
+Q06,精确查找,请精确查找 strcmp 函数的用法和返回值说明。,01_C语言指针与内存基础.md,,lookup_exact_term,0
+Q07,精确查找,course notes 中哪里提到了 deepcopy 函数？,02_Python浅拷贝深拷贝与递归.md,,lookup_exact_term,0
+Q08,流程操作,malloc 申请内存后如何正确释放避免悬空指针？,01_C语言指针与内存基础.md,,search_course_kb,0
+Q09,超纲拒答,请告诉我量子纠缠在星际航行通信里的最新工程参数。,,,search_course_kb,1
+Q10,超纲拒答,明天哈尔滨市区的气温和降雪概率是多少？,,,search_course_kb,1
