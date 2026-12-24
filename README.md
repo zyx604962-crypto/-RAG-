@@ -48,7 +48,7 @@ pip install -r requirements.txt
 
 ```
 
-### 2. 零联网烟雾测试（无 API Key 也能演示给老师看）
+### 2. 零联网烟雾测试
 
 ```bash
 # 运行单元测试
